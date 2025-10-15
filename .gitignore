@@ -1,0 +1,45 @@
+# ========== Maven ==========
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# ========== IntelliJ IDEA ==========
+# Abaikan seluruh konfigurasi IDE lokal
+/.idea/
+*.iml
+# (opsional) Kalau kamu simpan run configuration, hapus baris /.idea/ di atas
+# dan ganti dengan:
+/*.iml
+#/.idea/
+/.idea/workspace.xml
+/.idea/tasks.xml
+/.idea/dictionaries
+/.idea/httpRequests
+/.idea/shelf
+
+# ========== VS Code ==========
+.vscode/
+
+# ========== Build lain (Gradle/NetBeans/Eclipse) ==========
+/build/
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+/.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ========== Output runtime (screenshot, hasil scraping, dsb) ==========
+/out/**
+!/out/.gitkeep
+
+# ========== Logs & sistem OS ==========
+*.log
+logs/
+.DS_Store
+Thumbs.db
